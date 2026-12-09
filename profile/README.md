@@ -37,8 +37,11 @@ research through open-source software and reusable methodologies.
 
 ## Research Software & Repositories
 
-An overview of our research software and publications
-will be provided here as our repository collection grows.
+### Technology Diffusion
+
+| Repository | Description |
+| --- | --- |
+| [PySEDM](https://github.com/KIT-IIP-EDM/PySEDM) | Python-based framework for spatially explicit technology diffusion modeling, synthetic population generation, and building-level localization. |
 
 ## Further Information
 
