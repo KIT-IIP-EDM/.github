@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/KIT-IIP-EDM/.github/main/profile/assets/edm-banner.png"
+  <img src="https://raw.githubusercontent.com/KIT-IIP-EDM/.github/main/assets/edm-banner.png"
        alt="Energy Demand &amp; Mobility"
        width="100%">
 </p>
