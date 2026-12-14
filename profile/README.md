@@ -56,19 +56,26 @@ developed within our research group.
 [Explore all repositories](https://github.com/orgs/KIT-IIP-EDM/repositories) ·
 [Scientific publications](https://www.iip.kit.edu/english/6593.php)
 
+
 ## Research Areas
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📈 Energy Forecasting</h3>
+      <h3>
+        <img src="https://raw.githubusercontent.com/KIT-IIP-EDM/.github/main/assets/icons/forecasting.svg" width="40" height="40" alt="">
+        Energy Forecasting
+      </h3>
       <p>
         Data-driven and probabilistic forecasting of energy demand,
         electricity prices, and energy-related time series.
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🚘 Mobility</h3>
+      <h3>
+        <img src="https://raw.githubusercontent.com/KIT-IIP-EDM/.github/main/assets/icons/mobility.svg" width="40" height="40" alt="">
+        Mobility
+      </h3>
       <p>
         Transport electrification, mobility behavior,
         charging strategies, technology diffusion,
@@ -78,14 +85,20 @@ developed within our research group.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏠 Households</h3>
+      <h3>
+        <img src="https://raw.githubusercontent.com/KIT-IIP-EDM/.github/main/assets/icons/households.svg" width="40" height="40" alt="">
+        Households
+      </h3>
       <p>
         Residential energy demand, human behavior,
         technology adoption, and demand-side flexibility.
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🏭 Industry</h3>
+      <h3>
+        <img src="https://raw.githubusercontent.com/KIT-IIP-EDM/.github/main/assets/icons/industry.svg" width="40" height="40" alt="">
+        Industry
+      </h3>
       <p>
         Industrial decarbonization, electrification,
         energy demand, and flexibility.
@@ -93,6 +106,7 @@ developed within our research group.
     </td>
   </tr>
 </table>
+
 
 ## Research Methods
 
