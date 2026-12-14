@@ -97,52 +97,31 @@ developed within our research group.
 ## Research Methods
 
 We integrate complementary quantitative and empirical approaches
-to investigate complex socio-technical and economic systems
-across spatial and temporal scales.
+to address socio-technical and economic research questions:
 
-| Method | Focus |
-| :--- | :--- |
-| ⚙️ **Energy System Modeling & Optimization** | System interactions, technology pathways, and optimal decision-making. |
-| 👥 **Agent-based Modeling & Simulation** | Individual behavior, heterogeneous agents, and emerging system dynamics. |
-| 🧠 **Machine Learning & Data Science** | Data-driven modeling, prediction, and pattern recognition. |
-| 📊 **Econometrics & Statistical Modeling** | Quantitative analysis of economic and socio-technical relationships. |
-| 🔍 **Empirical Socio-economic Analysis** | Empirical data, human behavior, and real-world decision-making. |
+- Energy system modeling and mathematical optimization
+- Agent-based modeling and simulation
+- Machine learning and data science
+- Econometrics and statistical modeling
+- Empirical socio-economic analysis
 
 ## Open Science & Reproducibility
 
-We aim to support transparent, reproducible, and collaborative
-research through open-source software, documented methodologies,
-and reusable computational workflows.
+This organization is the shared platform for research software
+developed within EDM. We aim to make our research transparent,
+reproducible, and reusable by publishing documented code,
+computational workflows, and supporting materials wherever possible.
 
-Our commitment to open science includes:
+For installation instructions, data access requirements, licenses,
+and citation information, please refer to the individual repositories.
 
-- **Transparency** — documenting modeling assumptions, methods,
-  and computational workflows.
-- **Reproducibility** — providing code and supporting materials
-  to reproduce scientific results wherever possible.
-- **Reusability** — developing modular research software that
-  can be extended and applied to new research questions.
-- **Collaboration** — encouraging scientific exchange and
-  contributions across disciplines and institutions.
-
-For installation instructions, data access requirements,
-licenses, and citation information, please refer to the
-individual repositories.
+Contributions and scientific exchange are welcome.
 
 ---
 
 <p align="center">
-  <strong>Energy Demand &amp; Mobility (EDM)</strong><br>
-  Institute for Industrial Production (IIP)<br>
-  Karlsruhe Institute of Technology (KIT)
-</p>
-
-<p align="center">
-  <a href="https://www.iip.kit.edu/english/6576.php">Research Group</a> ·
-  <a href="https://www.iip.kit.edu/english/">Institute</a> ·
-  <a href="https://www.kit.edu/english/">University</a>
-</p>
-
-<p align="center">
+  <a href="https://www.iip.kit.edu/english/6576.php">Energy Demand &amp; Mobility</a> ·
+  <a href="https://www.iip.kit.edu/english/">Institute for Industrial Production</a> ·
+  <a href="https://www.kit.edu/english/">Karlsruhe Institute of Technology</a><br>
   <sub>Karlsruhe, Germany</sub>
 </p>
