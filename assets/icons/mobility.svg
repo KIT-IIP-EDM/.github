@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs><clipPath id="tile"><rect x="2" y="2" width="124" height="124" rx="19"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect width="128" height="128" fill="#075C50"/>
+<path d="M0 112 Q29 99 64 111 T128 108 V128 H0Z" fill="#49AE79"/>
+<path d="M0 121 Q39 108 75 119 T128 116 V128 H0Z" fill="#16866C"/>
+<path d="M18 72 L27 56 Q32 47 44 47 H64 Q75 47 82 56 L91 71 Q96 75 96 83 V91 Q96 96 90 96 H22 Q16 96 16 90 V79 Q16 75 18 72Z" fill="#F7FFFC"/>
+<path d="M31 70 L37 58 Q40 54 46 54 H63 Q70 54 75 59 L81 70Z" fill="#075C50"/>
+<circle cx="34" cy="95" r="9" fill="#075C50"/><circle cx="79" cy="95" r="9" fill="#075C50"/>
+<circle cx="34" cy="95" r="4" fill="#F7FFFC"/><circle cx="79" cy="95" r="4" fill="#F7FFFC"/>
+<path d="M25 81 H33 M77 81 H86" stroke="#075C50" stroke-width="4" stroke-linecap="round"/>
+<path d="M98 94 H103 Q111 94 111 86 V42 Q111 37 106 37 H96 Q91 37 91 42 V60" fill="none" stroke="#8BD9B7" stroke-width="5" stroke-linecap="round"/>
+<path d="M103 45 L97 55 H102 L99 63 L108 51 H103Z" fill="#F7FFFC"/></g></svg>

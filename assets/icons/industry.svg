@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs><clipPath id="tile"><rect x="2" y="2" width="124" height="124" rx="19"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect width="128" height="128" fill="#075C50"/>
+<path d="M0 112 Q29 99 64 111 T128 108 V128 H0Z" fill="#49AE79"/>
+<path d="M0 121 Q39 108 75 119 T128 116 V128 H0Z" fill="#16866C"/>
+<path d="M19 100 V58 L45 42 V58 L69 42 V58 L90 44 V100Z" fill="#F7FFFC" stroke="#F7FFFC" stroke-width="3" stroke-linejoin="round"/>
+<path d="M87 100 L92 28 H105 L110 100Z" fill="#F7FFFC"/>
+<path d="M92 36 H105" stroke="#075C50" stroke-width="3"/>
+<g fill="#075C50"><rect x="29" y="72" width="13" height="13" rx="1.5"/><rect x="49" y="72" width="13" height="13" rx="1.5"/><rect x="69" y="72" width="13" height="13" rx="1.5"/></g></g></svg>
